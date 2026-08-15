@@ -1,0 +1,77 @@
+DAY 4 - BACKTESTING & PERFORMANCE COMPARISON
+=============================================
+
+Backtest scope
+--------------
+Currency pairs:
+EUR/USD, GBP/USD, AUD/USD, USD/JPY, USD/INR
+
+Initial capital:
+$100,000.00
+
+Position size:
+$100,000.00 notional per trade
+
+Execution assumptions:
+Commission: $7.00 per side
+Spread: 1.5 pips
+Slippage: 0.5 pips
+
+Composite strategy
+------------------
+Completed trades: 4649
+Win rate: 20.46%
+Profit factor: 0.4355
+Gross P&L: $-194,403.01
+Net P&L: $-437,442.90
+Maximum drawdown: $-440,299.82
+Sharpe ratio: -8.3906
+Average holding time:
+15.24 hours
+
+MA-only strategy
+----------------
+Completed trades: 1609
+Win rate: 25.23%
+Profit factor: 0.6246
+Gross P&L: $-70,023.20
+Net P&L: $-154,231.16
+Maximum drawdown: $-157,951.41
+Sharpe ratio: -3.3569
+Average holding time:
+54.01 hours
+
+Walk-forward MA optimization
+----------------------------
+Number of OOS windows: 6
+Total OOS trades: 590
+Total OOS net P&L: $-79,265.71
+Overall OOS win rate: 29.32%
+Overall OOS profit factor: 0.5984
+
+Selected MA parameters by window
+--------------------------------
+Window 1: MA(20,100)
+Window 2: MA(20,100)
+Window 3: MA(20,100)
+Window 4: MA(50,100)
+Window 5: MA(20,50)
+Window 6: MA(50,100)
+
+Conclusion
+----------
+Under the tested execution assumptions, the MA-only strategy
+performed better than the Composite strategy on the full-period
+backtest in terms of net P&L, win rate, profit factor, Sharpe ratio,
+and maximum drawdown.
+
+However, both strategies were unprofitable over the full sample.
+
+The walk-forward analysis produced only one profitable out-of-sample
+window. The aggregated out-of-sample result remained negative, with
+an overall profit factor below 1. Therefore, the optimized MA
+strategy did not demonstrate consistent out-of-sample profitability
+across the six test windows.
+
+These results should be interpreted as research/backtesting results
+rather than evidence of live-trading profitability.

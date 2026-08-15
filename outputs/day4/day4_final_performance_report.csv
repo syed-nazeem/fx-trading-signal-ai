@@ -1,0 +1,24 @@
+Category,Metric,Value
+Backtest Assumption,Initial Capital,100000.0
+Backtest Assumption,Position Size,100000.0
+Backtest Assumption,Commission Per Side,7.0
+Backtest Assumption,Spread,1.5
+Backtest Assumption,Slippage,0.5
+Composite Strategy,Completed Trades,4649.0
+Composite Strategy,Win Rate,0.20456012045601205
+Composite Strategy,Profit Factor,0.4354594299682221
+Composite Strategy,Gross P&L (USD),-194403.00899264246
+Composite Strategy,Net P&L (USD),-437442.89869797276
+Composite Strategy,Maximum Drawdown (USD),-440299.8166786394
+Composite Strategy,Sharpe Ratio,-8.390602674535256
+MA-Only Strategy,Completed Trades,1609.0
+MA-Only Strategy,Win Rate,0.25233064014916096
+MA-Only Strategy,Profit Factor,0.6245636558294605
+MA-Only Strategy,Gross P&L (USD),-70023.19619220574
+MA-Only Strategy,Net P&L (USD),-154231.15612898947
+MA-Only Strategy,Maximum Drawdown (USD),-157951.40630884212
+MA-Only Strategy,Sharpe Ratio,-3.3569447009635005
+Walk-Forward OOS,OOS Trades,590.0
+Walk-Forward OOS,OOS Net P&L (USD),-79265.70730142383
+Walk-Forward OOS,OOS Win Rate,0.29322033898305083
+Walk-Forward OOS,OOS Profit Factor,0.598364505374267
