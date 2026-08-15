@@ -1,0 +1,152 @@
+DAY 5 - MACHINE LEARNING SIGNAL MODELS
+======================================
+
+Dataset
+-------
+Total cleaned observations: 57148
+Usable ML features: 36
+Training observations: 45718
+Final test observations: 11430
+
+Target distribution
+-------------------
+Training:
+Class 0 (DOWN): 51.22%
+Class 1 (UP):   48.78%
+
+Final test period:
+2026-03-13 14:00:00+00:00 to 2026-08-13 08:00:00+00:00
+
+Models trained
+--------------
+1. Random Forest
+2. XGBoost
+3. LSTM
+
+Random Forest
+-------------
+TimeSeriesSplit folds: 5
+
+Mean CV Accuracy:
+0.5202
+
+Mean CV Precision:
+0.5100
+
+Mean CV Recall:
+0.4762
+
+Mean CV F1:
+0.4900
+
+Final test Accuracy:
+0.5368
+
+Final test Precision:
+0.5214
+
+Final test Recall:
+0.4678
+
+Final test F1:
+0.4931
+
+XGBoost
+-------
+Best iteration:
+57
+
+Best validation score:
+0.691560
+
+Final test Accuracy:
+0.5279
+
+Final test Precision:
+0.5202
+
+Final test Recall:
+0.2554
+
+Final test F1:
+0.3426
+
+LSTM
+----
+Sequence length:
+24
+
+Number of features per timestep:
+36
+
+Best validation accuracy:
+0.5115
+
+Final test Accuracy:
+0.5179
+
+Final test Precision:
+0.4993
+
+Final test Recall:
+0.3705
+
+Final test F1:
+0.4254
+
+Model comparison
+----------------
+Best model by F1:
+Random Forest
+
+Best Accuracy:
+0.5368
+
+Best Precision:
+0.5214
+
+Best Recall:
+0.4678
+
+Best F1:
+0.4931
+
+SHAP analysis
+-------------
+SHAP was performed for the Random Forest using a
+2,000-row sample of the final test features.
+
+Top 10 SHAP features:
+
+1. Return_3H - 0.004532
+2. ClosePositionInRange - 0.003985
+3. Return_2H - 0.003787
+4. ATR_to_Range - 0.003767
+5. Price_EMA10_Ratio - 0.003199
+6. HighLowRange - 0.003090
+7. Volatility_6H - 0.002578
+8. Price_SMA10_Ratio - 0.002562
+9. Return_6H - 0.002042
+10. Return_1H - 0.002014
+
+Overall conclusion
+------------------
+Random Forest was the strongest of the three tested models
+on the final chronological test set, achieving the highest
+F1 score among Random Forest, XGBoost, and LSTM.
+
+However, the predictive performance remained modest, with
+Random Forest accuracy only moderately above a balanced
+binary-direction baseline.
+
+XGBoost showed low recall for the UP class, while the LSTM
+performed only modestly above chance level on the final
+test period.
+
+Therefore, the Day 5 experiments demonstrate a working
+ML signal-modeling pipeline, but they do not establish
+strong or reliable predictive performance suitable for
+assuming live trading profitability.
+
+These results are research findings rather than evidence
+of guaranteed real-world trading performance.
