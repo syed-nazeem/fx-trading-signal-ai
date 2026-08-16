@@ -1,0 +1,2 @@
+TradeID,PairName,Direction,EntryDateTime,ExitDateTime,HoldingSteps,NetPnL_USD,HoldingHours
+1,EUR/USD,LONG,2026-03-30 17:00:00+00:00,2026-08-13 07:00:00+00:00,2316,653.0269775390636,3254.0

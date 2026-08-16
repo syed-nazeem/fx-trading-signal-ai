@@ -1,0 +1,116 @@
+DAY 6 - REINFORCEMENT LEARNING AGENT
+====================================
+
+Objective
+---------
+A custom ForexTradingEnv was implemented using Gymnasium,
+followed by PPO and DQN reinforcement learning agents.
+Both agents were trained for approximately 100,000
+timesteps and evaluated on a chronological held-out
+EUR/USD test period.
+
+RL Environment
+--------------
+State features:
+Close, RSI_14, MACD, BB_pctB, SMA_10, SMA_50, ATR_14
+
+Action space:
+0 = HOLD
+1 = BUY
+2 = SELL
+
+Initial capital:
+$100,000
+
+Position size:
+$100,000
+
+Commission:
+$7 per side
+
+Spread:
+1.5 pips
+
+Slippage:
+0.5 pips
+
+PPO
+---
+Training timesteps:
+100,000
+
+Held-out test steps:
+2476
+
+Net P&L:
+$0.00
+
+Return:
+0.00%
+
+Completed trades:
+0
+
+PPO learned an overwhelmingly HOLD/flat policy on the
+held-out period and therefore produced no trading P&L.
+
+DQN
+---
+Training timesteps:
+100,000
+
+Held-out test steps:
+2476
+
+Net P&L:
+$653.03
+
+Return:
+0.65%
+
+Completed trades:
+1
+
+The DQN completed one long trade that remained open for most
+of the held-out test period and generated the positive test
+P&L shown above.
+
+Benchmarks
+----------
+Buy-and-hold EUR/USD:
+
+Net P&L:
+$-520.69
+
+Return:
+-0.52%
+
+MA(10,50):
+
+Net P&L:
+$-8,194.95
+
+Return:
+-8.19%
+
+Maximum Drawdown:
+$-10,408.10
+
+Overall Interpretation
+----------------------
+DQN produced the strongest test-period P&L among the four
+same-period approaches considered in this experiment.
+
+However, the result should not be interpreted as evidence
+of a robust or production-ready trading strategy. The DQN
+policy was highly concentrated in one long position, while
+PPO learned to remain flat throughout the test period.
+
+Therefore, the main Day 6 finding is that the RL framework
+was successfully implemented and evaluated, but the learned
+policies require further validation across multiple currency
+pairs, market regimes, and independent test periods before
+any conclusion about general trading effectiveness can be made.
+
+This experiment is a research/backtesting result and does
+not establish guaranteed live-trading profitability.
