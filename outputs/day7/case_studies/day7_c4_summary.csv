@@ -1,0 +1,13 @@
+Metric,Value
+Pair,EUR/CHF
+CaseStudy,EUR/CHF Floor Removal
+EventDate,2015-01-15
+EntryPrice,1.2
+PostEventPrice,0.85
+MarketReturn,-0.29166666666666663
+LongPriceImpact_CHF_Equivalent,-35000.0
+ShortPriceImpact_CHF_Equivalent,35000.0
+MaximumSinglePairExposurePct,0.15
+MaximumSinglePairExposure_USD,15000.0
+PortfolioShockLossAt15Pct_USD,-4374.999999999999
+PortfolioCapitalAfterShockAt15Pct_USD,95625.0

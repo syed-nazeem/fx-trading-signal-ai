@@ -1,0 +1,20 @@
+Metric,Value
+Pair,USD/JPY
+Event,USD/JPY Carry Trade Unwind
+EventWindowStart,2024-08-13 08:00:00+00:00
+EventWindowEnd,2024-08-30 20:00:00+00:00
+Observations,322
+StartingClose,147.84100341796875
+EndingClose,146.16600036621094
+MarketReturn,-0.011329759762400471
+LongPnL_USD,-1145.9594211794697
+ShortPnL_USD,1145.9594211794697
+SignalPathPnL_USD,-30.747708686974192
+SignalPathReturn,-0.00030747708686974193
+SignalPathMaxDrawdown_USD,-3030.6842083917
+FirstStrongSell,2024-08-16 17:00:00+00:00
+LongToShortReversal,2024-08-23 05:00:00+00:00
+WorstHourlyMove,2024-08-23 14:00:00+00:00
+SignalToReversalHours,156.0
+SignalToWorstMoveHours,165.0
+ReversalToWorstMoveHours,9.0

@@ -1,0 +1,5 @@
+CaseStudy,Pair,DataBasis,MarketImpact,PrimarySignalWeakness,PrimaryAdaptation,QuantitativeResult
+C1 - USD/JPY Carry Trade Unwind,USD/JPY,Dataset available portion,-0.011329759762400471,Delayed position adaptation after bearish detection,Regime detection + volatility filter + faster reversal,"Signal P&L $-30.75; Max DD $-3,030.68"
+C2 - GBP Flash Crash,GBP/USD,Project-guide event figures,-0.06023809523809531,"Insufficient velocity, liquidity and execution awareness",Session-aware sizing + liquidity scoring + execution controls,"$100K Long P&L $-7,590.00"
+C3 - USD/INR RBI Intervention,USD/INR,Dataset available portion,,Trend-following false breakouts in a range regime,Automatic regime detection + mean-reversion switching,"Mean Reversion $5,162.73; Adaptive $5,077.11"
+C4 - EUR/CHF Floor Removal,EUR/CHF,Project-guide event figures,-0.29166666666666663,Signal systems cannot reliably predict central-bank black swans,Independent exposure limits + black-swan risk controls,"15% exposure shock loss $-4,375.00"

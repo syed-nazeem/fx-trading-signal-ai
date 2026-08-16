@@ -1,0 +1,208 @@
+DAY 7 - FX CASE STUDY RESEARCH & ANALYSIS
+=========================================
+
+PROJECT OBJECTIVE
+-----------------
+Day 7 analyzed four official FX case studies and examined
+their market impact, signal-system behavior, and required
+signal/risk adaptations.
+
+CASE STUDY 1 — USD/JPY CARRY TRADE UNWIND
+------------------------------------------
+Event:
+USD/JPY carry-trade unwind during July-August 2024.
+
+Data basis:
+The available project dataset begins on 2024-08-13, so only
+the available August 13-30 portion was analyzed quantitatively.
+
+Available event-window market return:
+-1.13%
+
+$100K LONG P&L:
+$-1,145.96
+
+$100K SHORT P&L:
+$1,145.96
+
+Signal-path P&L:
+$-30.75
+
+Signal-path maximum drawdown:
+$-3,030.68
+
+First STRONG_SELL:
+2024-08-16 17:00:00+00:00
+
+LONG-to-SHORT reversal:
+2024-08-23 05:00:00+00:00
+
+STRONG_SELL to reversal delay:
+156.0 hours
+
+Main finding:
+The signal system detected bearish conditions before the
+worst hourly move, but the position-transition mechanism
+responded substantially later.
+
+Recommended adaptation:
+Introduce explicit regime detection, volatility confirmation,
+and faster position reduction/reversal during carry-unwind
+conditions.
+
+CASE STUDY 2 — GBP FLASH CRASH
+------------------------------
+Event:
+GBP/USD flash crash on 7 October 2016.
+
+Data basis:
+Project-guide event figures, because October 2016 is outside
+the available historical dataset.
+
+Price move:
+1.2600 -> 1.1841
+
+Market return:
+-6.02%
+
+$100K LONG P&L:
+$-7,590.00
+
+$100K SHORT P&L:
+$7,590.00
+
+Main finding:
+Trend signals may capture the broader direction but can be
+unprepared for extreme move velocity, thin liquidity, and
+price gaps.
+
+Recommended adaptation:
+Use session-aware position sizing, liquidity scoring,
+execution/order discipline, and explicit gap/slippage
+protections.
+
+CASE STUDY 3 — USD/INR RBI INTERVENTION
+----------------------------------------
+Event:
+USD/INR range-bound behavior associated with RBI intervention
+during the broader 2023-2024 period.
+
+Data basis:
+Available project dataset from August 13 to December 31,
+2024.
+
+Observed regime:
+The implemented RangeRatio rule classified almost the entire
+available sample as RANGE_BOUND.
+
+Mean-reversion P&L:
+$5,162.73
+
+Mean-reversion return:
+5.16%
+
+Mean-reversion maximum drawdown:
+$-556.26
+
+SMA(10,50) trend P&L:
+$-918.68
+
+SMA(10,50) trend return:
+-0.92%
+
+SMA(10,50) trend maximum drawdown:
+$-1,876.46
+
+Regime-adaptive P&L:
+$5,077.11
+
+Regime-adaptive return:
+5.08%
+
+Regime-adaptive maximum drawdown:
+$-556.26
+
+Main finding:
+The available 2024 sample strongly favored mean-reversion
+over the simple SMA trend-following approach.
+
+Recommended adaptation:
+Detect range-bound regimes automatically and switch to
+mean-reversion signals; remain cautious during transitional
+regimes.
+
+CASE STUDY 4 — EUR/CHF FLOOR REMOVAL
+-------------------------------------
+Event:
+Swiss National Bank EUR/CHF floor removal on 15 January 2015.
+
+Data basis:
+Project-guide event figures. EUR/CHF is not present in the
+project dataset and the historical event predates the dataset.
+
+Price move:
+1.2000 -> 0.8500
+
+Market return:
+-29.17%
+
+$100K-equivalent long price impact:
+-35,000.00 CHF-equivalent
+
+Maximum single-pair exposure under the project rule:
+15%
+
+Maximum exposure on $100K portfolio:
+$15,000.00
+
+Approximate loss at 15% exposure:
+$-4,375.00
+
+Main finding:
+A central-bank black-swan event cannot reliably be predicted
+by signal quality alone.
+
+Recommended adaptation:
+Maintain independent risk controls including single-pair
+exposure limits, diversification, emergency loss controls,
+and black-swan protection.
+
+CROSS-CASE FINDINGS
+-------------------
+C1 demonstrates the importance of faster regime-shift response.
+
+C2 demonstrates the importance of liquidity, session and
+execution awareness.
+
+C3 demonstrates the value of regime-dependent signal selection.
+
+C4 demonstrates that risk management must remain effective
+even when the signal itself cannot predict the event.
+
+OVERALL CONCLUSION
+------------------
+A single fixed signal architecture is unlikely to be optimal
+across all FX market regimes.
+
+The case studies support a regime-aware architecture in which:
+
+1. Trend-following is used when market structure is trending.
+2. Mean-reversion is used when a stable range is detected.
+3. Volatility and liquidity filters reduce exposure during
+   abnormal market conditions.
+4. Position transitions respond faster to regime changes.
+5. Independent portfolio risk controls cap losses during
+   unpredictable black-swan events.
+
+LIMITATIONS
+-----------
+C1 and C3 are based on available portions of the project
+dataset rather than the full historical event periods.
+
+C2 and C4 use event figures supplied by the project guide
+because the required historical observations are not present
+in the project dataset.
+
+Therefore, these results should be interpreted as case-study
+analysis and research evidence rather than proof of
+production-ready profitability.

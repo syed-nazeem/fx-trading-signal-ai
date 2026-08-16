@@ -1,0 +1,12 @@
+Metric,Value
+Event Date,2016-10-07
+Pair,GBP/USD
+Event Type,Flash Crash
+Approximate Price Move,1.2600 → 1.1841
+Approximate Duration,Approximately 2 minutes
+Market Return,-6.02%
+Long P&L on $100K,-7590.000000000008
+Short P&L on $100K,7590.000000000008
+Primary Signal-System Weakness,Insufficient velocity/liquidity awareness
+Key Risk,Gap/slippage during thin Asian-session liquidity
+Required Adaptation,Session-aware sizing + liquidity scoring + order discipline

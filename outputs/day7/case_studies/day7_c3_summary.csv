@@ -1,0 +1,21 @@
+Metric,Value
+Pair,USD/INR
+CaseStudy,USD/INR Range Trade - RBI Intervention
+AvailableWindowStart,2024-08-13 08:00:00+00:00
+AvailableWindowEnd,2024-12-31 22:00:00+00:00
+Observations,2043
+MinimumClose,83.44300079345703
+MaximumClose,85.73249816894531
+TotalPriceRange,2.2894973754882812
+RangeBoundObservations,2021
+TransitioningObservations,20
+TrendingObservations,0
+MeanReversionPnL_USD,5162.733752400083
+MeanReversionReturn,0.05162733752400083
+MeanReversionMaxDrawdown_USD,-556.2609836342745
+TrendPnL_USD,-918.682974109521
+TrendReturn,-0.00918682974109521
+TrendMaxDrawdown_USD,-1876.4555251484562
+AdaptivePnL_USD,5077.111165266126
+AdaptiveReturn,0.05077111165266126
+AdaptiveMaxDrawdown_USD,-556.2609836342745
