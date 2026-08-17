@@ -1,0 +1,212 @@
+DAY 8 - RISK MANAGEMENT FRAMEWORK
+=================================
+
+OBJECTIVE
+---------
+Day 8 implemented and compared multiple FX portfolio risk-management
+methods:
+
+1. Parametric VaR
+2. Historical Simulation VaR
+3. Correlated Multi-Pair Monte Carlo VaR
+4. CVaR / Expected Shortfall
+5. Kelly Criterion
+6. Half-Kelly Position Sizing
+7. Stress Testing
+8. Portfolio Exposure Controls
+
+MODEL PORTFOLIO
+---------------
+Initial portfolio capital:
+$100,000.00
+
+Currency pairs:
+EUR/USD
+USD/JPY
+GBP/USD
+AUD/USD
+USD/INR
+
+The initial reference portfolio used equal 20% weights across the
+five FX pairs.
+
+CORRELATION
+-----------
+The five-pair return matrix showed substantial cross-pair dependence,
+including strong positive relationships such as EUR/USD versus GBP/USD
+and negative relationships such as EUR/USD versus USD/JPY.
+
+This supports the use of correlated rather than independent Monte Carlo
+simulation.
+
+PARAMETRIC VaR
+--------------
+95% Parametric VaR:
+$77.83
+
+99% Parametric VaR:
+$110.33
+
+HISTORICAL VaR
+--------------
+95% Historical VaR:
+$69.92
+
+99% Historical VaR:
+$134.27
+
+MONTE CARLO VaR
+---------------
+100,000 correlated simulations were generated using the historical
+five-pair covariance structure.
+
+95% Monte Carlo VaR:
+$77.38
+
+99% Monte Carlo VaR:
+$110.39
+
+CVaR / EXPECTED SHORTFALL
+-------------------------
+95% Historical CVaR:
+$113.10
+
+99% Historical CVaR:
+$200.00
+
+The CVaR results are larger than VaR because CVaR measures the average
+loss within the tail beyond the VaR threshold.
+
+KELLY SIZING
+------------
+Empirical win probability:
+50.9650%
+
+Empirical payoff ratio:
+0.9991
+
+Full Kelly:
+1.8871%
+
+Half-Kelly:
+0.9435%
+
+Full Kelly position:
+$1,887.08
+
+Half-Kelly position:
+$943.54
+
+IMPORTANT KELLY LIMITATION
+--------------------------
+The Kelly inputs were estimated from hourly portfolio-return
+observations rather than independent completed trades.
+
+Therefore, the Kelly values are empirical return-based approximations
+and should not be interpreted as a fully validated trade-level Kelly
+allocation.
+
+STRESS TESTING
+--------------
+Worst observed historical portfolio return:
+-0.6869%
+
+Worst observed historical loss:
+$686.93
+
+The stress scenarios were:
+
+-1%  -> -$1,000
+-2%  -> -$2,000
+-5%  -> -$5,000
+-10% -> -$10,000
+
+All four stress scenarios were more severe than the single worst
+observed historical portfolio loss in the sample.
+
+RISK LIMITS
+-----------
+Maximum single-pair exposure:
+15%
+
+Maximum portfolio drawdown:
+10%
+
+The original equal-weight portfolio allocated 20% to each pair,
+creating a single-pair exposure breach relative to the 15% control.
+
+RISK-CAPPED PORTFOLIO
+---------------------
+The portfolio was therefore capped at 15% per FX pair:
+
+EUR/USD   15%
+USD/JPY   15%
+GBP/USD   15%
+AUD/USD   15%
+USD/INR   15%
+
+The remaining 25% was retained as cash/reserve.
+
+Risk-capped historical 95% VaR:
+$52.44
+
+Risk-capped historical 99% VaR:
+$100.70
+
+Risk-capped historical 95% CVaR:
+$84.82
+
+Risk-capped historical 99% CVaR:
+$150.00
+
+The exposure cap reduced modeled portfolio volatility and tail losses
+relative to the original equal-weight portfolio.
+
+OVERALL CONCLUSION
+------------------
+The Day 8 results support a layered risk-management framework rather
+than relying on one risk metric.
+
+VaR provides a loss threshold.
+CVaR measures the severity of losses inside the tail.
+Monte Carlo provides a scenario-based correlated estimate.
+Stress testing evaluates extreme deterministic shocks.
+Kelly provides a growth-oriented sizing estimate.
+
+These methods should be combined with explicit exposure limits,
+drawdown controls, and cash reserves.
+
+The 15% single-pair exposure cap is particularly important for
+protecting the portfolio from concentrated losses and is consistent
+with the project's black-swan risk-control framework.
+
+The risk framework is therefore:
+
+RISK ESTIMATION
+    ->
+TAIL RISK MEASUREMENT
+    ->
+STRESS TESTING
+    ->
+POSITION SIZING
+    ->
+EXPOSURE LIMITS
+    ->
+PORTFOLIO MONITORING
+
+LIMITATIONS
+-----------
+The analysis uses the available project dataset and hourly return
+observations.
+
+VaR estimates are horizon-specific to the return interval used in the
+calculation.
+
+Kelly sizing is an empirical approximation based on hourly portfolio
+returns rather than independent completed trades.
+
+Monte Carlo results depend on the historical mean/covariance
+assumptions and multivariate-normal simulation structure.
+
+These results are research/backtesting outputs and do not guarantee
+live-trading risk or profitability.
