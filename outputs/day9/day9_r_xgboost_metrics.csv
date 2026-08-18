@@ -1,0 +1,2 @@
+Model,Accuracy,Kappa,TrainRows,TestRows,Features,Trees,MaxDepth,Eta
+XGBoost,0.35586464252395894,-0.006799795808369405,47175,11791,27,100,4,0.05

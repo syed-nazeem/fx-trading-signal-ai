@@ -1,0 +1,2 @@
+Model,Accuracy,Kappa,TrainRows,TestRows,Features,Trees,Mtry
+Random Forest,0.46255618692222883,0.005470383822508392,47175,11791,22,100,4

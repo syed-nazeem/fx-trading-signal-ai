@@ -1,0 +1,11 @@
+Section,Metric,Value
+Signal Generation,Dataset Rows,59492
+Signal Generation,Currency Pairs,5
+Random Forest,Accuracy,0.462556186922229
+XGBoost,Accuracy,0.355864642523959
+Majority Baseline,Accuracy,0.463997964549232
+Monte Carlo VaR,95% VaR USD,86.8989220238496
+Monte Carlo VaR,99% VaR USD,123.948175185415
+Monte Carlo CVaR,95% CVaR USD,109.746855324589
+Monte Carlo CVaR,99% CVaR USD,142.60455243986
+Shiny Dashboard,Status,Completed
